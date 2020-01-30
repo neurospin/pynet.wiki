@@ -1,1 +1,1 @@
-@ NeuroSpin
+DeepLearningGroup @ NeuroSpin
